@@ -33,7 +33,7 @@ This isn’t just a static page — it’s a smart chatbot-style experience desi
 ## 🚀 Live Project
 
 🔗 **View it here:**  
-[https://bazalsarfraz786.github.io/Bazal_Sarfraz-portfolio](https://bazalsarfraz.github.io/Digital_Chatbot_portfolio/)
+[https://bazalsarfraz.github.io/Bazal_Sarfraz-portfolio](https://bazalsarfraz.github.io/Digital_Chatbot_portfolio/)
 
 ---
 
